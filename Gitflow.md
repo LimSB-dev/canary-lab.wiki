@@ -1,0 +1,1 @@
+I'm thinking of a commonly used gitflow strategy. At the same time, I'm thinking about running a branch in a way that's a little more suitable for myself because it's a personal project.
