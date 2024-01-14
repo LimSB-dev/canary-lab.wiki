@@ -1,7 +1,7 @@
 ## Indent Rule:
 
-Decide whether to use 2 or 4 spaces or tabs and use them consistently.
-Please specify in which case you want to apply indentation (conditions, iteration, etc.).
+Decide whether to use 2 spaces and use them consistently.
+Of course, Eslint will solve it.
 
 ## Naming rules:
 
@@ -9,7 +9,8 @@ Please specify in which case you want to apply indentation (conditions, iteratio
 Use concise names that convey meaning well. Instead of `userCount`, we prefer clear expressions such as `numberOfUsers`.
 
 ### Functions/Methods
-Use a combination of verbs and nouns to clearly express your intent. Use it with getUserData.
+Use a combination of verbs and nouns to clearly express your intent.
+Use it with `getUserData` or `postUserData`.
 
 ### Class
 Use Camel Case and select a name that illustrates the class's role or responsibility.
