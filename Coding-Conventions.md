@@ -1,6 +1,7 @@
 ## Indent Rule:
 
 Decide whether to use 2 spaces and use them consistently.
+
 Of course, Eslint will solve it.
 
 ## Naming rules:
@@ -10,6 +11,7 @@ Use concise names that convey meaning well. Instead of `userCount`, we prefer cl
 
 ### Functions/Methods
 Use a combination of verbs and nouns to clearly express your intent.
+
 Use it with `getUserData` or `postUserData`.
 
 ### Class
